@@ -8,7 +8,7 @@ const ROOT = process.cwd();
 const DOCS = path.join(ROOT, 'docs');
 const STATIC = path.join(ROOT, 'static');
 const OUT = path.join(ROOT, 'dist');
-const SITE_URL = (process.env.SITE_URL || 'https://weekly.zhihai.me').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://secweekly.zhihai.me').replace(/\/$/, '');
 const SITE_NAME = '证券科技周刊';
 const SITE_DESC = '每周记录值得分享的全球证券科技动态：交易所与基础设施、监管科技、代币化、AI 与券商、IT 厂商。';
 
