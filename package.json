@@ -1,15 +1,7 @@
 {
-    "name": "secweekly",
-    "yuqueConfig": {
-      "postPath": "docs",
-      "cachePath": "yuque.json",
-      "mdNameFormat": "title",
-      "adapter": "hexo",
-      "concurrency": 5,
-      "baseUrl": "https://www.yuque.com/api/v2",
-      "login": "securities",
-      "repo": "secweekly",
-      "onlyPublished": true,
-      "onlyPublic": true
-    }
-  }
+  "name": "secweekly-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs && npx pagefind --site dist" },
+  "dependencies": { "gray-matter": "^4.0.3", "marked": "^14.1.0", "pagefind": "^1.1.0" }
+}
