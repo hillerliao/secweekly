@@ -45,7 +45,7 @@ function seriesOf(title) {
 }
 const SERIES = {
   sectech: { name: '证券科技周刊', since: '2026' },
-  internet: { name: '互联网证券周刊（旧刊）', since: '2019–2020' },
+  internet: { name: '互联网证券周刊（旧刊）', since: '2019–2021' },
   other: { name: '更早的记录', since: '2018–2020' },
 };
 function slugOf(fm, file) {
